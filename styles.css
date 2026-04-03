@@ -21,6 +21,21 @@ header {
     padding: 15px 10%;
 }
 
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    padding: 50px 10%;
+}
+
+.hero .text {
+    flex: 0 1 auto;
+}
+
+.hero img {
+    flex: 0 1 auto;
+}
+
 footer {
     display: flex;
     align-items: center;
@@ -36,11 +51,23 @@ footer {
 
 main {
     flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .info {
     display: flex;
     flex-direction: column;
+    align-items: center;
+    padding: 50px 20%;
+}
+
+.image-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
 }
 
 .info-box {
@@ -50,10 +77,16 @@ main {
 .quote {
     display: flex;
     flex-direction: column;
+    text-align: center;
+    background-color: #E5E7eb;
+    padding: 50px 20%;
 }
 
 .call-to-action {
     display: flex;
+    background-color: #3882f6;
+    padding: 25px;
+    margin: 50px;
 }
 
 ul {
