@@ -1,0 +1,54 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Roboto, sans-serif;
+}
+
+body {
+    display:flex;
+    flex-direction: column;
+}
+
+header, footer, .hero {
+    color: #F9FAF8;
+    background-color: #1F2937;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+
+}
+
+main {
+    flex: 1;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-box {
+    display: flex;
+}
+
+.quote {
+    display: flex;
+    flex-direction: column;
+}
+
+.call-to-action {
+    display: flex;
+}
+
+ul {
+    display: flex;
+    list-style-type: none;
+    gap: 15px;
+    justify-content: flex-end;
+}
