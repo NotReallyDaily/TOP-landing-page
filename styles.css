@@ -33,6 +33,7 @@ footer {
     display: flex;
     justify-content: space-between;
     align-self: center;
+    align-items: center;
     padding: 100px 0;
     width:75%;
     gap: 25px;
@@ -40,7 +41,7 @@ footer {
 
 .hero img {
     background-color: grey;
-    flex: 1 0 auto;
+    flex: 0 0 auto;
 }
 
 .bigtext {
