@@ -139,6 +139,12 @@ blockquote {
     text-align: left;
 }
 
+.quotefrom {
+    text-align: right;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
 .call-to-action {
     display: flex;
     width: 75%;
